@@ -5,11 +5,11 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mithinlo" alt="mithinlo" /></a> </p>
 
-- 🔭 I’m currently working on **Automated Ai Content Pipline**
+- 🔭 I’m currently working on [Automated Ai Content Pipline](https://github.com/Mithinlo/A-Ditor)
 
 - 🌱 I’m currently learning **Content Creation**
 
-- 🤝 I’m looking for help with **Automated Ai Content Pipeline**
+- 🤝 I’m looking for help with [Automated Ai Content Pipeline](https://github.com/Mithinlo/A-Ditor)
 
 - 💬 Ask me about **Full Stack Dev**
 
