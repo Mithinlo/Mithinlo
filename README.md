@@ -1,34 +1,194 @@
-<h1 align="center">Hi 👋, I'm Marasakatla Mithin Kishore</h1>
-<h3 align="center">A software developer engineer seeking SDE roles · Full-Stack · Python · Flask · MCA 2024–2026</h3>
+ <div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mithinlo&label=Profile%20views&color=0e75b6&style=flat" alt="mithinlo" /> </p>
+# 👋 Hi, I'm Marasakatla Mithin Kishore
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mithinlo" alt="mithinlo" /></a> </p>
+### Software Developer | Full-Stack Developer | Python & AI
 
-- 🔭 I’m currently working on [Automated Ai Content Pipline](https://github.com/Mithinlo/A-Ditor)
+**Building practical solutions. Exploring AI. Turning ideas into applications.**
 
-- 🌱 I’m currently learning **Content Creation**
+[![GitHub followers](https://img.shields.io/github/followers/Mithinlo?style=for-the-badge&logo=github&color=181717)](https://github.com/Mithinlo)
+[![Profile Views](https://komarev.com/ghpvc/?username=Mithinlo&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS)](https://github.com/Mithinlo)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/m-mithin-kishore)
 
-- 🤝 I’m looking for help with [Automated Ai Content Pipeline](https://github.com/Mithinlo/A-Ditor)
+</div>
 
-- 💬 Ask me about **Full Stack Dev**
+---
 
-- 📫 How to reach me **bunnym802@gmail.com**
+## 🚀 About Me
 
-- ⚡ Fun fact **I am a Content Creator and Actor.**
+I'm **Mithin Kishore**, an MCA graduate (2024–2026) passionate about software development, full-stack engineering and building practical technology solutions.
 
-<h3 align="left">Connect with me:</h3>
+- 🔭 Currently working on **[A-Ditor – Automated AI Content Pipeline](https://github.com/Mithinlo/A-Ditor)**
+- 🌱 Currently exploring **AI, automation and content creation**
+- 💻 Interested in **Software Development, Full-Stack Engineering and Python**
+- 🎯 Actively seeking **Software Development Engineer (SDE) opportunities**
+- 🤝 Open to collaborating on interesting software and AI projects
+- 🎬 Content Creator & Actor
+- 📫 Reach me at: **bunnym802@gmail.com**
+
+> I believe in learning by building, experimenting and turning ideas into real-world applications.
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mithinlo&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="Mithin's GitHub Statistics" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mithinlo&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
+
+</div>
+
+### 📈 Repository Overview
+
+<div align="center">
+
+![Public Repositories](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/Mithinlo&query=%24.public_repos&label=PUBLIC%20REPOSITORIES&color=blue&style=for-the-badge&logo=github)
+
+![Followers](https://img.shields.io/github/followers/Mithinlo?label=FOLLOWERS&style=for-the-badge&color=brightgreen&logo=github)
+
+</div>
+
+---
+
+## 🔥 Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Mithinlo&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Contribution Streak" />
+
+</div>
+
+---
+
+## 📉 Contribution Activity Graph
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mithinlo&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity Graph" />
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=Mithinlo&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="GitHub Profile Trophies" />
+
+</div>
+
+---
+
+## 💻 Tech Stack & Tools
+
+### Programming Languages
+
 <p align="left">
-<a href="https://linkedin.com/in/m-mithin-kishore" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="m-mithin-kishore" height="30" width="40" /></a>
-<a href="https://instagram.com/_me_thin_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="_me_thin_" height="30" width="40" /></a>
-<a href="https://discord.gg/https://discord.com/users/761634864201859112" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="https://discord.com/users/761634864201859112" height="30" width="40" /></a>
+<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" width="45" alt="Python"/></a>
+<a href="https://www.java.com/"><img src="https://skillicons.dev/icons?i=java" width="45" alt="Java"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=javascript" width="45" alt="JavaScript"/></a>
+<a href="https://en.cppreference.com/w/c"><img src="https://skillicons.dev/icons?i=c" width="45" alt="C"/></a>
+<a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" width="45" alt="C++"/></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+### Frontend Development
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mithinlo&show_icons=true&locale=en&layout=compact" alt="mithinlo" /></p>
+<p align="left">
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" width="45" alt="HTML"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" width="45" alt="CSS"/></a>
+<a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" width="45" alt="React"/></a>
+<a href="https://angular.dev/"><img src="https://skillicons.dev/icons?i=angular" width="45" alt="Angular"/></a>
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mithinlo&show_icons=true&locale=en" alt="mithinlo" /></p>
+### Backend Development
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mithinlo&" alt="mithinlo" /></p>
+<p align="left">
+<a href="https://www.djangoproject.com/"><img src="https://skillicons.dev/icons?i=django" width="45" alt="Django"/></a>
+<a href="https://flask.palletsprojects.com/"><img src="https://skillicons.dev/icons?i=flask" width="45" alt="Flask"/></a>
+<a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" width="45" alt="Node.js"/></a>
+</p>
+
+### Databases
+
+<p align="left">
+<a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" width="45" alt="MongoDB"/></a>
+<a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" width="45" alt="MySQL"/></a>
+<a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" width="45" alt="PostgreSQL"/></a>
+</p>
+
+### AI / Machine Learning & Data Science
+
+<p align="left">
+<a href="https://pytorch.org/"><img src="https://skillicons.dev/icons?i=pytorch" width="45" alt="PyTorch"/></a>
+<a href="https://www.tensorflow.org/"><img src="https://skillicons.dev/icons?i=tensorflow" width="45" alt="TensorFlow"/></a>
+<a href="https://scikit-learn.org/"><img src="https://skillicons.dev/icons?i=sklearn" width="45" alt="Scikit-learn"/></a>
+<a href="https://pandas.pydata.org/"><img src="https://skillicons.dev/icons?i=pandas" width="45" alt="Pandas"/></a>
+</p>
+
+### Developer Tools & Technologies
+
+<p align="left">
+<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="45" alt="Git"/></a>
+<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub"/></a>
+<a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" width="45" alt="Docker"/></a>
+<a href="https://kubernetes.io/"><img src="https://skillicons.dev/icons?i=kubernetes" width="45" alt="Kubernetes"/></a>
+<a href="https://kafka.apache.org/"><img src="https://skillicons.dev/icons?i=kafka" width="45" alt="Kafka"/></a>
+<a href="https://developer.android.com/"><img src="https://skillicons.dev/icons?i=androidstudio" width="45" alt="Android Studio"/></a>
+</p>
+
+---
+
+## 🌟 Featured Project
+
+<div align="center">
+
+<a href="https://github.com/Mithinlo/A-Ditor">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Mithinlo&repo=A-Ditor&theme=tokyonight&hide_border=true" alt="A-Ditor Featured Project"/>
+</a>
+
+</div>
+
+**A-Ditor – Automated AI Content Pipeline**
+
+An ongoing project focused on automating AI-assisted content workflows.
+
+🔗 [Explore the repository](https://github.com/Mithinlo/A-Ditor)
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://linkedin.com/in/m-mithin-kishore">
+<img src="https://img.shields.io/badge/LinkedIn-Mithin%20Kishore-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+</a>
+
+<a href="https://instagram.com/_me_thin_">
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
+
+<a href="mailto:bunnym802@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<a href="https://discord.com/users/761634864201859112">
+<img src="https://img.shields.io/badge/Discord-Connect-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 "Building today. Improving tomorrow."
+
+⭐ If you find something interesting in my repositories, feel free to explore and connect!
+
+**Thanks for visiting my GitHub profile!**
+
+</div>
