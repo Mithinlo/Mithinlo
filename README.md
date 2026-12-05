@@ -16,6 +16,15 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://discord.com/users/761634864201859112" target="_blank">
+    <img src="https://img.shields.io/badge/Discord-761634864201859112-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
+  </a>
+  <a href="https://www.instagram.com/_me_thin_" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-_me_thin_-42616b?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+</p>
+
 ---
 
 ## 👨‍💻 About Me
@@ -61,13 +70,13 @@ Currently seeking **Specialist Programmer (SP)** or **Digital Specialist Enginee
 
 ### Databases & AI/ML
 <p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-learn" width="40" height="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicons/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicons/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" height="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicons/master/icons/sqlite/sqlite-original.svg" alt="SQLite" width="40" height="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicons/master/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" width="40" height="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicons/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="40" height="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicons/master/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicons/master/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-learn" width="40" height="40" />
 </p>
 
 **Core CS & AI/ML:** Data Structures & Algorithms • Object-Oriented Programming • SDLC • Prompt Engineering • Agentic AI • LLM APIs • Claude Code • MLflow • Gunicorn
@@ -165,6 +174,12 @@ Currently seeking **Specialist Programmer (SP)** or **Digital Specialist Enginee
   </a>
   <a href="https://motuscore.netlify.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-00C4CC?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://discord.com/users/761634864201859112" target="_blank">
+    <img src="https://img.shields.io/badge/Discord-761634864201859112-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
+  </a>
+  <a href="https://www.instagram.com/_me_thin_" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-_me_thin_-42616b?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
 </p>
 
